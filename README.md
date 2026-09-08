@@ -7,10 +7,11 @@ A simple Python automation tool that automatically organizes files into folders 
 - Automatically detects file extensions
 - Organizes files into categories
 - Supports images, videos, documents, audio, and archives
-- Creates folders automatically
+- Creates category folders automatically
 - Prevents filename conflicts
 - Handles permission and file system errors
 - Shows an organization summary
+- Moves files safely without overwriting existing files
 
 ## Supported File Types
 
@@ -33,5 +34,5 @@ A simple Python automation tool that automatically organizes files into folders 
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/smart-file-organizer.git
-cd smart-file-organizer/
+git clone https://github.com/dilshodnurmamatov728-droid/smart-file-organizer.git
+cd smart-file-organizer
